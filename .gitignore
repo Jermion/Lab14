@@ -1,0 +1,13 @@
+# Compiled executables
+/Client
+/Server
+
+# Object files
+*.o
+
+# IDE configuration files
+.idea/
+.vscode/
+
+# Transaction log
+transactions.log
